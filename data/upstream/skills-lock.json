@@ -1,8 +1,8 @@
 {
   "repo": "coupler-io/skills",
-  "commit_sha": "cf24f3e3dac682ebe4e00f0461bcb3acd50605db",
+  "commit_sha": "53d1504f2f07d97d3efce5a7c4bc334d30c33542",
   "path": "skills-index.json",
-  "sha256": "de02277fd81830a8a8e4f79fe13dc588606503c7801abb5324f2c5403448e1e0",
-  "retrieved_on": "2026-10-04",
-  "skill_count": 86
+  "sha256": "8a4c89931f679ecbfada04881dd01891a45c98c7c26abc15d12542de277f28d9",
+  "retrieved_on": "2026-12-26",
+  "skill_count": 122
 }
